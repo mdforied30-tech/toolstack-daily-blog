@@ -1,7 +1,7 @@
 # ToolStack Daily — Cloudflare Pages test blog
 
 Static HTML/CSS site. No build step, no external fonts or scripts.
-Placeholder domain used in canonical/OG/sitemap: `https://toolstack-daily.pages.dev/`
+Placeholder domain used in canonical/OG/sitemap: `https://toolstack-daily-5xw.pages.dev/`
 (update these if the final Pages project name differs).
 
 ## Deploy on Cloudflare Pages
@@ -13,7 +13,7 @@ Option B (direct upload): Workers & Pages → Create → Pages → Upload assets
 drag this folder's contents in. No build command needed.
 
 After deploy:
-1. Confirm the real `*.pages.dev` URL; if it is not `toolstack-daily.pages.dev`,
+1. Confirm the real `*.pages.dev` URL; if it is not `toolstack-daily-5xw.pages.dev`,
    find-replace that domain in all `.html`, `robots.txt` and `sitemap.xml`.
 2. Add the site to Google Search Console and submit `sitemap.xml`.
 3. Only add Adsterra/AdSense code after that domain is approved by the network.
